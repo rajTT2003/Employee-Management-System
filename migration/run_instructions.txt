@@ -1,0 +1,2 @@
+Run in Root folder:
+python -m migration.migration_runner upgrade

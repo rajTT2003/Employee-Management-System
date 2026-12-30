@@ -1,0 +1,60 @@
+Company context and authorization
+
+Company selection
+Company membership loading
+System-admin vs company-admin permissions
+Company-scoped repository queries
+Security administration workflows
+
+User creation, activation, deactivation
+Password reset/change
+Role and permission assignment
+Company-user membership
+Employee-account linking
+Remove public registration
+Core and configuration administration
+
+Companies, branches, addresses, countries
+Departments and positions
+Earning/deduction types
+Pay frequencies
+Payroll/system settings
+Tax rules, brackets, components
+Leave types, schedules, holidays, break policies
+Human resources workflows
+
+Employee lifecycle
+Effective-dated assignments
+Compensation history
+Allowances/deductions
+Employee documents
+Attendance workflows
+
+Attendance entry
+Timesheet approval
+Leave approval
+Schedule assignment
+Break tracking
+Calculated-field protection
+Payroll workflows
+
+Period/run creation
+Payroll calculation
+Payslip generation
+Approval/finalization
+Adjustments
+Payment recording
+Void/reversal handling
+Reports and export
+
+Company, employee, department, date, status, period, and run filters
+CSV/text export
+Payroll, attendance, leave, statutory, payment, and headcount reports
+Testing and hardening
+
+Repository integration tests
+Service validation tests
+Authorization tests
+Payroll workflow tests
+Report query tests
+Database rollback/error testing
