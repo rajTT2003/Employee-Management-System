@@ -4,9 +4,7 @@
 
 ### Overview
 
-The initial documented release of the Employee Management System provides an interactive Python CLI for managing employees and related core, attendance, payroll, configuration, security, and reporting data in Microsoft SQL Server.
-
-This release establishes the application architecture, database foundation, migration workflow, interactive user flow, project documentation, and dependency manifest.
+Initial release of a Python CLI employee management system backed by Microsoft SQL Server, covering HR, attendance, payroll, configuration, security, reporting, migrations, and Jamaican 2026 demo payroll data.
 
 ### Added
 
